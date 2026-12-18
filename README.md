@@ -17,7 +17,7 @@ Reads button state on GPIO 27 (INPUT_PULLUP). When pressed (LOW), turns buzzer o
 | Buzzer    | GPIO 25   |
 
 ## Part of
-[EC Simplified](https://youtube.com/@ec-simplified) — ESP32 beginner series
+[EC Simplified](https://www.youtube.com/@ECSimplifiedKannada) — ESP32 beginner series
 
 
 
